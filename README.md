@@ -88,4 +88,4 @@ To auto-create PNG/JPG copies for compatibility, run:
   - `git push -u origin main`
 
 ## Contact
-- Hind Madkour — <madkourhind@gmail.com>
+- Hind Madkour — <madkourhind@gmail.com>"# Frauds-detection-ML" 
